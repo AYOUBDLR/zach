@@ -1,0 +1,6 @@
+{
+  "name": "Target $750 Gift Card Reward",
+  "description": "Follow the steps below to claim your $750 Target Gift Card promotional reward.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
